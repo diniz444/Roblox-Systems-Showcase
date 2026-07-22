@@ -1,7 +1,5 @@
 # Hi, I'm Davi! 👋
 
-# Hi, I'm Davi! 👋
-
 I'm a Roblox gameplay programmer from Brazil.
 
 I enjoy building gameplay systems and creating fun player experiences using Luau.
