@@ -26,13 +26,10 @@ I enjoy building gameplay systems and creating fun player experiences using Luau
 A collection of gameplay systems I've built, including:
 
 - Combat System
-- Inventory System
-- Character Collection
 - RNG System
 - Upgrade System
 - Data Saving
 - NPC Management
-- Economy System
 
 ---
 
